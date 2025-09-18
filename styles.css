@@ -1,0 +1,32 @@
+a:link{
+    color: hsl(199, 89%, 72%);
+}
+a:hover {
+    color: hsl(199, 100%, 83%);
+    font-size: 1.1em;
+}
+a:active{
+    color: hsl(240, 100%, 50%);
+    font-size: 1.1em;
+}
+a:visited{
+    color: hsl(0, 1%, 61%);
+}
+
+li:hover{
+    background-color: hsl(60, 86%, 67%);
+}
+li:not(:hover){
+    background-color: rgb(133, 133, 122);
+}
+li:nth-child(3){
+    background-color: hsl(208, 67%, 79%);
+}
+#greeting p{
+    background-color: hsl(185, 88%, 65%);
+    padding: 10px;
+    display: none;
+}
+#greeting:hover p{
+    display: block;
+}
